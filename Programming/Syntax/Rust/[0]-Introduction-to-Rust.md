@@ -152,50 +152,52 @@ Rust lets you:
     22.4 Handling Results  
 
 **Error Handling**  
-    23. **[The Result Type & the `?` Operator](./[23]-Result-Type-and-the-Question-Mark-Operator.md)**  
-        23.1 Propagating Errors Manually  
-        23.2 The ? Operator  
-        23.3 ? and Error Conversion  
-        23.4 ? in main  
-    24. **[Panic & Unwinding](./[24]-Panic-and-Unwinding.md)**  
-        24.1 What a Panic Is  
-        24.2 Unwinding vs. Aborting  
-        24.3 Catching Panics  
-        24.4 When to Panic vs. Return Result  
-    25. **[Custom Error Types & Error Handling Crates (thiserror, anyhow)](./[25]-Custom-Error-Types.md)**  
-        25.1 Writing a Custom Error Enum  
-        25.2 thiserror: Less Boilerplate  
-        25.3 anyhow: Flexible Application Errors  
-        25.4 Choosing Between Them  
+
+23. **[The Result Type & the `?` Operator](./[23]-Result-Type-and-the-Question-Mark-Operator.md)**  
+    23.1 Propagating Errors Manually  
+    23.2 The ? Operator  
+    23.3 ? and Error Conversion  
+    23.4 ? in main  
+24. **[Panic & Unwinding](./[24]-Panic-and-Unwinding.md)**  
+    24.1 What a Panic Is  
+    24.2 Unwinding vs. Aborting  
+    24.3 Catching Panics  
+    24.4 When to Panic vs. Return Result  
+25. **[Custom Error Types & Error Handling Crates (thiserror, anyhow)](./[25]-Custom-Error-Types.md)**  
+    25.1 Writing a Custom Error Enum  
+    25.2 thiserror: Less Boilerplate  
+    25.3 anyhow: Flexible Application Errors  
+    25.4 Choosing Between Them  
 
 **Traits & Generics**  
-    26. **[Traits & Trait Bounds](./[26]-Traits-and-Trait-Bounds.md)**  
+
+26. **[Traits & Trait Bounds](./[26]-Traits-and-Trait-Bounds.md)**  
         26.1 Defining and Implementing a Trait  
         26.2 Default Implementations  
         26.3 Traits as Parameters  
         26.4 Multiple Trait Bounds  
         26.5 Returning Types That Implement a Trait  
-    27. **[Generics](./[27]-Generics.md)**  
-        27.1 Why Generics?  
-        27.2 Generic Structs and Enums  
-        27.3 Generic Methods  
-        27.4 Zero-Cost Abstraction  
-    28. **[Default Trait Implementations & Trait Objects (`dyn`)](./[28]-Trait-Objects.md)**  
-        28.1 Default Implementations, Revisited  
-        28.2 The Problem Trait Objects Solve  
-        28.3 dyn Trait  
-        28.4 Static vs. Dynamic Dispatch  
-    29. **[Common Standard Traits (Clone, Copy, Debug, PartialEq, Iterator)](./[29]-Common-Standard-Traits.md)**  
-        29.1 Deriving Traits  
-        29.2 Debug and Display  
-        29.3 Clone and Copy, Revisited  
-        29.4 PartialEq and Eq  
-        29.5 The Iterator Trait  
-    30. **[Operator Overloading (std::ops)](./[30]-Operator-Overloading.md)**  
-        30.1 Operators Are Traits  
-        30.2 Implementing Add  
-        30.3 Other Common Operator Traits  
-        30.4 When to Overload Operators  
+27. **[Generics](./[27]-Generics.md)**  
+    27.1 Why Generics?  
+    27.2 Generic Structs and Enums  
+    27.3 Generic Methods  
+    27.4 Zero-Cost Abstraction  
+28. **[Default Trait Implementations & Trait Objects (`dyn`)](./[28]-Trait-Objects.md)**  
+    28.1 Default Implementations, Revisited  
+    28.2 The Problem Trait Objects Solve  
+    28.3 dyn Trait  
+    28.4 Static vs. Dynamic Dispatch  
+29. **[Common Standard Traits (Clone, Copy, Debug, PartialEq, Iterator)](./[29]-Common-Standard-Traits.md)**  
+    29.1 Deriving Traits  
+    29.2 Debug and Display  
+    29.3 Clone and Copy, Revisited  
+    29.4 PartialEq and Eq  
+    29.5 The Iterator Trait  
+30. **[Operator Overloading (std::ops)](./[30]-Operator-Overloading.md)**  
+    30.1 Operators Are Traits  
+    30.2 Implementing Add  
+    30.3 Other Common Operator Traits  
+    30.4 When to Overload Operators  
 
 **Modules & Project Organization**  
     31. **[Modules, Paths & Visibility (`mod`, `pub`, `use`)](./[31]-Modules-Paths-and-Visibility.md)**  
