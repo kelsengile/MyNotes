@@ -185,3 +185,7 @@ Contributions are welcome. Before opening a pull request, please read [CONTRIBUT
 ### Why This Exists
  
 Notes scattered across apps, tabs, and notebooks are easy to lose. This repository keeps everything in one searchable, versioned, and backed-up place — structured enough to teach from, and personal enough to keep growing indefinitely.
+
+---
+
+*Last Updated: December 2026*

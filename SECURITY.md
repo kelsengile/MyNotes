@@ -56,3 +56,5 @@ Please allow reasonable time for a fix before sharing a problem publicly, and ac
 ---
 
 *Thanks for helping keep this resource safe and trustworthy.*
+
+*Last Updated: December 2026*
