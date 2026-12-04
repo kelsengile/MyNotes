@@ -53,3 +53,5 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 ---
 
 *Be kind, keep learning, and help others do the same.*
+
+*Last Updated: December 2026*

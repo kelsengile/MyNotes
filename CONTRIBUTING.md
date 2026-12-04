@@ -165,4 +165,8 @@ Example:
 
 If you spot an error, have a suggestion, or aren't sure how something should be formatted, feel free to open an issue before submitting a pull request.
 
+---
+
 *Happy learning, and thanks for helping improve this resource!*
+
+*Last Updated: December 2026*
